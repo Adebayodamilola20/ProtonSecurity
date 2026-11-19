@@ -329,12 +329,12 @@ All colors MUST be HSL.
 @keyframes cookie-pop {
   from {
     opacity: 0;
-    transform: translateY(24px);
+    transform: translateX(110%);
   }
 
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: translateX(0);
   }
 }
 

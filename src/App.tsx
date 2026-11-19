@@ -18,6 +18,7 @@ import PolicyStatement from "./pages/PolicyStatement";
 import BlogPost from "./pages/BlogPost"; // Add this import
 import Login from "./pages/Login";
 import NotFound from "./pages/NotFound";
+import IntroSplash from "./components/IntroSplash";
 
 const queryClient = new QueryClient();
 
@@ -26,6 +27,7 @@ const App = () => (
     <TooltipProvider>
       <Toaster />
       <Sonner />
+      <IntroSplash />
       <BrowserRouter>
         <Routes>
           {/* Routes with Layout */}
