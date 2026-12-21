@@ -4,13 +4,14 @@ import Lenis from "lenis";
 import "lenis/dist/lenis.css";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Shield, Award, Users, Globe, MessageCircle, Send, Trash2 } from "lucide-react";
+import { ArrowRight, Shield, Truck, Cpu, CalendarCheck, MessageCircle, Send, Trash2 } from "lucide-react";
 import { directors } from "@/data/directors";
 import { services } from "@/data/services";
 import DirectorCard from "@/components/DirectorCard";
 import AnimatedSection from "@/components/AnimatedSection";
 import CountUp from "@/components/CountUp";
 import Testimonials from "@/components/Testimonials";
+import ParticleLogo from "@/components/ParticleLogo";
 import heroImage from "@/assets/IMG_2209.jpg";
 import heroImage2 from "@/assets/parttern.jpg";
 import heroImage3 from "@/assets/pop.jpg";
@@ -296,21 +297,10 @@ Website contact page: /contact
       <style>{BOUNCE_ANIMATION_STYLE}</style>
 
       <section className="relative min-h-[90vh] flex items-center justify-start overflow-hidden py-20 md:py-0">
-        <div className="absolute inset-0 z-0">
-          {heroImages.map((img, index) => (
-            <div
-              key={index}
-              className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${index === currentHeroIndex ? "opacity-100" : "opacity-0"
-                }`}
-            >
-              <img
-                src={img}
-                alt={`Proton Security Hero ${index + 1}`}
-                className={`w-full h-full object-cover ${index === currentHeroIndex ? "animate-zoom-out" : ""}`}
-              />
-            </div>
-          ))}
-          <div className="absolute inset-0 bg-black/40 z-10"></div>
+        <div className="absolute inset-0 z-0 bg-[#060d20]">
+          <div className="absolute left-1/2 md:left-[68%] top-0 -translate-x-1/2 w-[520px] h-[520px] rounded-full bg-yellow-500/10 blur-3xl" />
+          <ParticleLogo className="absolute inset-y-0 right-0 w-full md:w-[58%] h-full opacity-40 md:opacity-100" />
+          <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-yellow-500/30 to-transparent" />
         </div>
 
         <div className="relative z-10 container-custom px-4 text-white">
@@ -323,7 +313,7 @@ Website contact page: /contact
                 We Enable Your Safety to Achieve More.
               </h1>
               <p className="text-xl md:text-2xl mb-10 max-w-2xl text-gray-200">
-                We go beyond protecting spaces to safeguarding futures, seamlessly integrating security expertise, advanced technology, and forward-thinking protection strategies.
+                We are an enterprise security solutions organization, enabling businesses, government and high net worth individuals to achieve more.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-start">
                 <Link to="/contact">
@@ -351,8 +341,8 @@ Website contact page: /contact
                 [
                   { end: 21, label: "Years Experience" },
                   { end: 12000, label: "Trained Professionals" },
-                  { end: 60, label: "Corporate Clients" },
-                  { end: 7, label: "Countries Served" },
+                  { end: 500, label: "Corporate Clients" },
+                  { end: 3, label: "Countries Served" },
                 ].map((stat) => (
                   <div
                     key={`${copy}-${stat.label}`}
@@ -445,7 +435,7 @@ Website contact page: /contact
                   The Standard in Security Excellence
                 </h2>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                  We're a premier provider of comprehensive security solutions, integrating advanced technology with decades of proven expertise to deliver exceptional protection for businesses and organizations worldwide.
+                  We are a premier provider of integrated security services across every operating business sector in Nigeria, e.g. Financial, Manufacturing, Hospitality, Maritime, Construction, Telecom, Agriculture, Education, Oil & Gas etc., with presence in every state in the Federal Republic of Nigeria including the FCT. We integrate advanced technology with decades of proven expertise to deliver exceptional protection for businesses and organizations in Nigeria and Ghana.
                 </p>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">
                   Our team of certified professionals draws on extensive military, law enforcement, and corporate security backgrounds to design tailored solutions that effectively address your unique security challenges.
@@ -464,29 +454,29 @@ Website contact page: /contact
                   <div className="w-12 h-12 rounded-lg bg-primary flex items-center justify-center mb-4">
                     <Shield size={24} className="text-highlight" />
                   </div>
-                  <h3 className="text-xl font-bold mb-2 text-primary">Secured Logistics</h3>
+                  <h3 className="text-xl font-bold mb-2 text-primary">Manned Guarding</h3>
+                  <p className="text-sm text-gray-600">Trained, vetted guards protecting your people and premises 24/7.</p>
+                </Card>
+                <Card className="bg-white border border-gray-200 shadow-sm p-6 hover:-translate-y-1 hover:shadow-lg hover:border-primary/30 transition-all">
+                  <div className="w-12 h-12 rounded-lg bg-primary flex items-center justify-center mb-4">
+                    <Truck size={24} className="text-highlight" />
+                  </div>
+                  <h3 className="text-xl font-bold mb-2 text-primary">Secure Logistics</h3>
                   <p className="text-sm text-gray-600">Combines security and technology to transit and move high-value assets.</p>
                 </Card>
                 <Card className="bg-white border border-gray-200 shadow-sm p-6 hover:-translate-y-1 hover:shadow-lg hover:border-primary/30 transition-all">
                   <div className="w-12 h-12 rounded-lg bg-primary flex items-center justify-center mb-4">
-                    <Award size={24} className="text-highlight" />
+                    <Cpu size={24} className="text-highlight" />
                   </div>
-                  <h3 className="text-xl font-bold mb-2 text-primary">Award Winning</h3>
-                  <p className="text-sm text-gray-600">Recognized for exceptional service delivery</p>
+                  <h3 className="text-xl font-bold mb-2 text-primary">Technology</h3>
+                  <p className="text-sm text-gray-600">Smart surveillance, access control and monitoring systems.</p>
                 </Card>
                 <Card className="bg-white border border-gray-200 shadow-sm p-6 hover:-translate-y-1 hover:shadow-lg hover:border-primary/30 transition-all">
                   <div className="w-12 h-12 rounded-lg bg-primary flex items-center justify-center mb-4">
-                    <Users size={24} className="text-highlight" />
+                    <CalendarCheck size={24} className="text-highlight" />
                   </div>
-                  <h3 className="text-xl font-bold mb-2 text-primary">Expert Team</h3>
-                  <p className="text-sm text-gray-600">Highly trained security professionals</p>
-                </Card>
-                <Card className="bg-white border border-gray-200 shadow-sm p-6 hover:-translate-y-1 hover:shadow-lg hover:border-primary/30 transition-all">
-                  <div className="w-12 h-12 rounded-lg bg-primary flex items-center justify-center mb-4">
-                    <Globe size={24} className="text-highlight" />
-                  </div>
-                  <h3 className="text-xl font-bold mb-2 text-primary">Global Reach</h3>
-                  <p className="text-sm text-gray-600">International security operations</p>
+                  <h3 className="text-xl font-bold mb-2 text-primary">Event Security</h3>
+                  <p className="text-sm text-gray-600">Crowd control and protection for events of every size.</p>
                 </Card>
               </div>
             </AnimatedSection>

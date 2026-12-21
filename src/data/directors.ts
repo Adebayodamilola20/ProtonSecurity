@@ -51,19 +51,20 @@ export const directors: Director[] = [
     images: [olumide, olumideAlt],
     social: {}
   },
-  {
-    id: "olabisi-familusi",
-    name: "Olabisi Familusi",
-    title: "Director of Business Development and Strategy",
-    bio: "A dynamic, results-driven, and innovative business strategist with nearly 18 years of progressive experience in Sales, Marketing, and Revenue Optimization. Recognized for driving sustainable growth, improving brand visibility, and developing high-performing teams across diverse markets and industries.",
-    achievements: [
-      "Drove 40% regional revenue growth through strategic business expansion.",
-      "Built and maintained high-value relationships with multinational clients.",
-      "Led digital transformation initiatives improving operational efficiency.",
-      "Directed cross-functional teams to exceed performance targets.",
-      "Launched new services that boosted market visibility and client retention."
-    ],
-    images: [familusi, img2172, img2174],
-    social: {}
-  },
+  // Olabisi Familusi is no longer with Proton — entry kept commented out.
+//   {
+//     id: "olabisi-familusi",
+//     name: "Olabisi Familusi",
+//     title: "Director of Business Development and Strategy",
+//     bio: "A dynamic, results-driven, and innovative business strategist with nearly 18 years of progressive experience in Sales, Marketing, and Revenue Optimization. Recognized for driving sustainable growth, improving brand visibility, and developing high-performing teams across diverse markets and industries.",
+//     achievements: [
+//       "Drove 40% regional revenue growth through strategic business expansion.",
+//       "Built and maintained high-value relationships with multinational clients.",
+//       "Led digital transformation initiatives improving operational efficiency.",
+//       "Directed cross-functional teams to exceed performance targets.",
+//       "Launched new services that boosted market visibility and client retention."
+//     ],
+//     images: [familusi, img2172, img2174],
+//     social: {}
+//   },
 ];
