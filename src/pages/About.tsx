@@ -139,16 +139,16 @@ const About = () => {
             <AnimatedSection>
               <div>
                 <Globe size={56} className="text-highlight mb-6" />
-                <h2 className="text-4xl font-bold mb-6">Global Reach and Strategic Partnerships</h2>
+                <h2 className="text-4xl font-bold mb-6">National Reach and Strategic Partnerships</h2>
                 <p className="text-lg text-gray-200 mb-6 leading-relaxed">
-                  Proton Security maintains strategic partnerships and operational presence across six continents, enabling us to deliver consistent, high-quality security solutions globally.
+                  Proton Security maintains strategic partnerships and operational presence across 36 States in the Federal Republic of Nigeria including the FCT and Ghana, enabling us to deliver consistent, high-quality integrated security solutions.
                 </p>
                 <div className="space-y-4">
                   <div className="flex items-start">
                     <div className="w-2 h-2 bg-highlight rounded-full mt-2 mr-3"></div>
                     <div>
-                      <h4 className="font-semibold mb-1">Global Network</h4>
-                      <p className="text-gray-300">Partnerships with leading security organizations worldwide</p>
+                      <h4 className="font-semibold mb-1">National Network</h4>
+                      <p className="text-gray-300">Partnerships with top and high net worth organizations nationwide</p>
                     </div>
                   </div>
                   <div className="flex items-start">
