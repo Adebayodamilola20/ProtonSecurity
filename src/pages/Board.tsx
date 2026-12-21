@@ -1,21 +1,10 @@
 import { directors } from "@/data/directors";
 import DirectorCard from "@/components/DirectorCard";
 import AnimatedSection from "@/components/AnimatedSection";
-import PageHero from "@/components/PageHero";
-import boardHeroImg from "@/assets/board-meeting.jpg";
 
 const Board = () => {
   return (
     <div className="min-h-screen">
-      {/*Hero section */}
-      <PageHero
-        eyebrow="Leadership"
-        title="Directors"
-        subtitle="Meet the experienced leaders driving Proton Security's vision and excellence"
-        image={boardHeroImg}
-        imageAlt="Proton Security leadership meeting"
-      />
-
       {/* Directors Grid */}
       <section className="section-padding bg-background">
         <div className="container-custom">
