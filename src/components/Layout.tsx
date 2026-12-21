@@ -40,9 +40,9 @@ const Layout = ({ children }) => {
           <div className="flex items-center justify-between h-20 px-4">
             {/* Logo */}
             <Link to="/" className="flex items-center space-x-3">
-              <img src={logo} alt="Proton Security Logo" className="w-40 h-40 object-contain" />
+              <img src={logo} alt="Proton Security Logo" className="w-24 h-16 -ml-3 md:ml-0 md:w-40 md:h-40 object-contain" />
               <div>
-                <div className="text-xl font-bold">Proton Security</div>
+                <div className="text-lg md:text-xl font-bold">Proton Security</div>
                 <div className="text-xs text-accent">Services Nigeria Limited</div>
               </div>
             </Link>
