@@ -188,13 +188,13 @@ const About = () => {
                     </div>
                     <div className="p-2">
                       <div className="text-4xl font-bold text-highlight mb-1">
-                        <CountUp end={60} suffix="+" />
+                        <CountUp end={500} suffix="+" />
                       </div>
                       <div className="text-sm text-gray-300 uppercase tracking-wider">Corporate Clients</div>
                     </div>
                     <div className="p-2">
                       <div className="text-4xl font-bold text-highlight mb-1">
-                        <CountUp end={7} suffix="+" />
+                        <CountUp end={3} suffix="+" />
                       </div>
                       <div className="text-sm text-gray-300 uppercase tracking-wider">Countries Served</div>
                     </div>
