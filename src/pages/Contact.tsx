@@ -8,7 +8,7 @@ import AnimatedSection from "@/components/AnimatedSection";
 import { useToast } from "@/hooks/use-toast";
 import emailjs from '@emailjs/browser';
 import PageHero from "@/components/PageHero";
-import contactHeroImg from "@/assets/IMG_2232.jpg";
+import contactHeroImg from "@/assets/contact-uniform.jpg";
 
 const ContactCard = ({ icon, title, info }: { icon: ReactNode, title: string, info: string[] }) => (
   <div className="min-w-[300px] flex-shrink-0">
